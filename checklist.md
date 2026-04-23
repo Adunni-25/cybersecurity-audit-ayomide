@@ -1,22 +1,17 @@
 # Security Checklist
 
 **Audit Type:** Home Wi-Fi / Small Office Network  
-**Auditor:** [Your Full Name]  
-**Date:** [Date of Audit]
-
+**Auditor:** Tijani Ayomide  
+**Date:** 23rd April, 2026.
 ---
 
 | Item Checked | Status (Safe / Risky) | Evidence | Notes |
 |---|---|---|---|
-| Wi-Fi password is strong (12+ chars, mixed) | [Safe / Risky] | Screenshot added | [e.g., Password uses letters, numbers, symbols] |
-| WPA2 or WPA3 encryption is enabled | [Safe / Risky] | Screenshot added | [e.g., WPA2 is enabled on the router] |
-| Router admin password changed from default | [Safe / Risky] | Screenshot added | [e.g., Default "admin/admin" was changed] |
-| WPS (Wi-Fi Protected Setup) is disabled | [Safe / Risky] | Screenshot added | [e.g., WPS was found enabled — risky] |
-| No unknown devices connected to the network | [Safe / Risky] | Screenshot added | [e.g., X devices found, all recognized] |
-| Router firmware is up to date | [Safe / Risky] | Screenshot added | [e.g., Firmware version checked in router panel] |
-| Network name (SSID) does not reveal personal info | [Safe / Risky] | Screenshot added | [e.g., SSID does not contain name or address] |
-| Guest network is set up for visitors (optional) | [Safe / Risky] | Screenshot added | [e.g., No guest network configured] |
-
----
-
-> **How to access your router panel:** Open your browser and go to `192.168.1.1` or `192.168.0.1`. Log in with your router's admin credentials (usually printed on the router itself).
+| Wi-Fi password is strong (8 chars, mixed) | Risky | Screenshot added | Password is 8 characters with uppercase, lowercase and numbers but lacks special characters and sufficient length |
+| WPA2 or WPA3 encryption is enabled | Safe | Screenshot added | WPA2-PSK is enabled on the router |
+| Router admin password changed from default | Risky | Screenshot added | Username is still "admin" and default password has not been changed — high risk |
+| WPS is disabled | Safe | N/A | No WPS toggle found on router; feature appears disabled by default at firmware level |
+| No unknown devices connected to the network | Safe | Screenshot added | 3 devices found: personal laptop, phone, and CCTV camera — all recognised |
+| Router firmware is up to date | Risky | Screenshot added | Firmware version C125_AIRTEL-20230301 suggests last update was March 2023 — over 2 years ago. No manual update option; controlled by Airtel |
+| SSID does not reveal personal info | Safe | Screenshot added | Wi-Fi name contains router brand name but no personal details such as name or address |
+| Guest network configured for visitors | Risky | N/A | No guest network found on router — all visitors share the main network |
