@@ -1,33 +1,70 @@
 # Recommendations
 
-**Based on the findings from the Home Wi-Fi / Small Office Network audit, the following actions are recommended:**
+**Audit Type:** Home Wi-Fi / Small Office Network  
+**Auditor:** Tijani Ayomide
+**Date:** 23rd April, 2026.
 
 ---
 
-## 1. Change the Router Admin Password Immediately
-The default admin credentials (`admin/admin` or `admin/password`) are publicly known and the first thing an attacker will try. Log into your router panel and set a strong, unique admin password that is different from your Wi-Fi password.
+## Priority 1 — CRITICAL (Fix Immediately)
 
-## 2. Use a Strong Wi-Fi Password
-Your Wi-Fi password should be at least 12 characters long and include a mix of uppercase letters, lowercase letters, numbers, and special characters (e.g., `@`, `#`, `!`). Avoid using your name, address, or phone number.
-
-## 3. Upgrade Encryption to WPA3 (or Ensure WPA2 is Enabled)
-If your router supports WPA3, enable it for stronger protection. If not, ensure WPA2 is enabled. Never use WEP or WPA (original) — these are outdated and easily cracked.
-
-## 4. Disable WPS (Wi-Fi Protected Setup)
-WPS has known security vulnerabilities that allow attackers to brute-force their way onto your network. Disable it in your router's wireless settings panel.
-
-## 5. Update Your Router Firmware
-Manufacturers release firmware updates to fix security vulnerabilities. Check your router's admin panel for available updates and apply them. Enable automatic updates if that option is available.
-
-## 6. Review Connected Devices Regularly
-Periodically log into your router and check the list of connected devices. If you see any device you do not recognise, investigate and block it.
-
-## 7. Set Up a Guest Network
-If your router supports it, create a separate guest network for visitors and smart home devices. This prevents guests from accessing your main devices (laptops, phones) even if they are on the same Wi-Fi.
-
-## 8. Avoid a Generic or Revealing SSID
-Do not use your name, apartment number, or ISP name as your Wi-Fi network name. A neutral name gives away less information to potential attackers scanning nearby networks.
+### 1. Change the Router Admin Password
+The default username "admin" and default password have not been changed. 
+This is the most urgent fix needed. Log into the router admin panel at 
+192.168.1.1, go to Management → Account Management → Edit, and set a 
+strong new password that is:
+- At least 12 characters long
+- Different from your Wi-Fi password
+- Contains uppercase, lowercase, numbers and special characters
+- Example format: `Sky@2024!Network`
 
 ---
 
-> **Priority order:** Fix items 1 and 4 first — they carry the highest risk and take less than 5 minutes to resolve.
+## Priority 2 — HIGH (Fix This Week)
+
+### 2. Strengthen the Wi-Fi Password
+The current Wi-Fi password is only 8 characters and lacks special characters. 
+Change it to a password that is:
+- At least 12 characters long
+- Contains uppercase, lowercase, numbers AND special characters (!@#$%)
+- Not a recognisable word or personal detail
+- Go to Wireless → Wireless Network Settings → Password to change it
+
+### 3. Contact Airtel About Firmware Updates
+Since firmware updates are controlled remotely by Airtel, contact Airtel 
+customer support and request a firmware update for your router. The current 
+firmware (C125_AIRTEL-20230301) is over two years old and may contain 
+unpatched security vulnerabilities.
+
+---
+
+## Priority 3 — MEDIUM (Good Practice)
+
+### 4. Set Up a Guest Network
+Configure a separate guest network for visitors and smart home devices like 
+the CCTV camera. This isolates IoT devices from your main devices (laptop 
+and phone), reducing risk if any one device is compromised. Check if your 
+router supports this under the Wireless settings.
+
+### 5. Monitor Connected Devices Regularly
+Make it a habit to log into your router panel every few weeks and check the 
+list of connected devices under Home Network. If you ever see an unrecognised 
+device, change your Wi-Fi password immediately.
+
+### 6. Rename Your SSID
+Consider changing your Wi-Fi network name to something neutral that does not 
+reveal the router brand or any personal information. Something like "Network_5G" 
+or "HomeWifi_24" works well.
+
+---
+
+## Summary Table
+
+| Recommendation | Priority | Difficulty |
+|---|---|---|
+| Change router admin password | 🔴 Critical | Easy |
+| Strengthen Wi-Fi password | 🟠 High | Easy |
+| Request firmware update from Airtel | 🟠 High | Easy |
+| Set up guest network | 🟡 Medium | Moderate |
+| Monitor connected devices regularly | 🟡 Medium | Easy |
+| Rename SSID | 🟢 Low | Easy |
